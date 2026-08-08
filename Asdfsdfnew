@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Telegram Channel Invite</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(180deg, #d8f5dc 0%, #c4ebd0 100%);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 10px 15px 30px 15px; /* Telegram header ko upar lane ke liye padding kam ki hai */
+    }
+
+    /* Top Telegram Header */
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      margin-top: 10px;
+      margin-bottom: 18px;
+      width: 100%;
+    }
+
+    .telegram-icon {
+      width: 44px;
+      height: 44px;
+      background-color: #2aabee;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .header-text {
+      font-size: 32px;
+      font-weight: 600;
+      color: #000000;
+      letter-spacing: -0.5px;
+    }
+
+    /* Bada White Box Card */
+    .card {
+      background: #ffffff;
+      width: 100%;
+      max-width: 390px;
+      border-radius: 24px;
+      padding: 65px 25px 60px 25px; /* Padding badha kar box ko bada aur lamba kiya hai */
+      text-align: center;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    }
+
+    .title {
+      font-size: 32px;
+      font-weight: 700;
+      color: #000000;
+      margin-bottom: 8px;
+    }
+
+    .subscribers {
+      font-size: 18px;
+      color: #707579;
+      margin-bottom: 35px;
+    }
+
+    .btn-join {
+      display: block;
+      width: 100%;
+      background-color: #2aabee;
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 17px;
+      padding: 16px 0;
+      border-radius: 12px;
+      margin-bottom: 35px;
+      letter-spacing: 0.5px;
+    }
+
+    .description {
+      font-size: 18px;
+      color: #000000;
+      line-height: 1.45;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <div class="header">
+    <div class="telegram-icon">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="22" y1="2" x2="11" y2="13"></line>
+        <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+      </svg>
+    </div>
+    <span class="header-text">Telegram</span>
+  </div>
+
+  <!-- Card -->
+  <div class="card">
+    <h1 class="title">Pinki Vip 💋</h1>
+    <p class="subscribers">51 907 subscribers</p>
+    
+    <!-- YAHAN APNA TELEGRAM LINK DAALEIN -->
+    <a href="https://t.me/+wC1kckcPSjozYzBl" class="btn-join">JOIN CHANNEL</a>
+    
+    <p class="description">
+      You are invited to the channel <strong>Pinki Vip 💋</strong>. Click above to join.
+    </p>
+  </div>
+
+</body>
+</html>
